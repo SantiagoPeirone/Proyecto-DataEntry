@@ -1,0 +1,494 @@
+GUÍA DE EXCEL PARA TRABAJOS DE DATA ENTRY Referencia práctica de
+funciones, comandos y atajos Nivel: inicial a intermedio Idioma de
+funciones: se indican nombres en español y, cuando corresponde, en
+inglés. Nota: los nombres de funciones y separadores pueden variar según
+la versión y la configuración regional de Excel. En muchas instalaciones
+en español se utiliza punto y coma (;) como separador de argumentos; en
+otras, coma (,).
+
+============================================================ 1.
+CONCEPTOS BÁSICOS DE EXCEL
+============================================================
+
+LIBRO: archivo de Excel que puede contener varias hojas. HOJA: pestaña
+dentro del libro donde se organizan los datos. CELDA: intersección de
+una columna y una fila. Ejemplo: A1. RANGO: conjunto de celdas. Ejemplo:
+A1:D20. COLUMNA: conjunto vertical de celdas, identificado por letras.
+FILA: conjunto horizontal de celdas, identificado por números. FÓRMULA:
+expresión que comienza con = y realiza un cálculo o transformación.
+FUNCIÓN: fórmula predefinida de Excel, por ejemplo =SUMA(A1:A10).
+REFERENCIA RELATIVA: A1 cambia al copiar la fórmula a otra posición.
+REFERENCIA ABSOLUTA: $A$1 permanece fija al copiar la fórmula.
+REFERENCIA MIXTA: $A1 fija la columna; A$1 fija la fila. TABLA: rango
+convertido en una estructura con encabezados, filtros y expansión
+automática. FILTRO: permite mostrar solamente los registros que cumplen
+determinados criterios. ORDENAR: reorganiza filas según uno o varios
+campos.
+
+Buenas prácticas para bases de datos: - Una fila debe representar un
+único registro. - Una columna debe contener un único tipo de dato. -
+Usar una sola fila de encabezados, con nombres claros y únicos. - Evitar
+celdas combinadas dentro de la base. - No dejar filas o columnas vacías
+en medio de los datos. - No mezclar valores y comentarios en una misma
+columna. - Conservar siempre una copia intacta del archivo original. -
+No completar datos faltantes inventando información. - Mantener
+identificadores únicos cuando existan.
+
+============================================================ 2. ATAJOS
+DE TECLADO ESENCIALES
+============================================================
+
+CTRL + C: copiar la selección. CTRL + X: cortar la selección. CTRL + V:
+pegar. CTRL + Z: deshacer la última acción. CTRL + Y: rehacer una acción
+deshecha. CTRL + S: guardar el libro. CTRL + P: abrir la pantalla de
+impresión. CTRL + F: buscar texto o valores. CTRL + H: buscar y
+reemplazar. CTRL + A: seleccionar el área actual o toda la hoja, según
+el contexto y versión. CTRL + B: aplicar o abrir opciones de negrita en
+algunas versiones/configuraciones; en Excel en español puede variar.
+CTRL + 1: abrir Formato de celdas. CTRL + T: crear una tabla a partir
+del rango seleccionado. CTRL + SHIFT + L: activar o desactivar filtros.
+CTRL + ;: insertar la fecha actual como valor fijo. CTRL + SHIFT + ;:
+insertar la hora actual como valor fijo. ALT + ENTER: insertar un salto
+de línea dentro de una celda. F2: editar la celda activa. F4: alternar
+referencias relativas/absolutas mientras se edita una fórmula; también
+repite ciertas acciones. ESC: cancelar la edición o cerrar un menú.
+ENTER: confirmar el contenido de una celda. TAB: confirmar y avanzar a
+la celda siguiente. SHIFT + TAB: volver a la celda anterior. CTRL +
+flecha: desplazarse hasta el borde del bloque de datos. CTRL + SHIFT +
+flecha: seleccionar hasta el borde del bloque de datos. CTRL + HOME: ir
+al inicio de la hoja. CTRL + END: ir a la última celda utilizada.
+SHIFT + ESPACIO: seleccionar la fila. CTRL + ESPACIO: seleccionar la
+columna. CTRL + D: rellenar hacia abajo desde la celda o rango superior.
+CTRL + R: rellenar hacia la derecha en muchas versiones; puede variar
+según idioma. CTRL + E: Relleno rápido en versiones compatibles. CTRL +
+SHIFT + 1: aplicar formato numérico con dos decimales. CTRL + SHIFT + 4:
+aplicar formato de moneda. CTRL + SHIFT + 5: aplicar formato de
+porcentaje. CTRL + SHIFT + 6: aplicar formato científico. CTRL + SHIFT +
+7: aplicar borde exterior en algunas versiones. CTRL + SHIFT + 9:
+mostrar filas ocultas seleccionadas. CTRL + SHIFT + 0: mostrar columnas
+ocultas; puede estar bloqueado por Windows. CTRL + PAGE UP / PAGE DOWN:
+cambiar entre hojas del libro.
+
+Consejo: los atajos pueden variar entre Windows, Mac, Excel web y
+configuraciones regionales. Verificar los que no coincidan en la versión
+instalada.
+
+============================================================ 3.
+FUNCIONES DE TEXTO
+============================================================
+
+IZQUIERDA(texto; núm_caracteres) Extrae caracteres desde el comienzo de
+un texto. Ejemplo: =IZQUIERDA(A2;3) Uso: extraer prefijos o códigos.
+
+DERECHA(texto; núm_caracteres) Extrae caracteres desde el final de un
+texto. Ejemplo: =DERECHA(A2;4) Uso: obtener últimos dígitos de un código
+o teléfono.
+
+EXTRAE(texto; posición_inicial; núm_caracteres) Extrae una cantidad de
+caracteres desde una posición determinada. Ejemplo: =EXTRAE(A2;4;5) Uso:
+separar partes de códigos estructurados.
+
+LARGO(texto) Devuelve la cantidad de caracteres, incluidos espacios.
+Ejemplo: =LARGO(A2) Uso: detectar valores con longitudes inesperadas.
+
+ESPACIOS(texto) Elimina espacios iniciales y finales y reduce espacios
+repetidos entre palabras. Ejemplo: =ESPACIOS(A2) Uso: limpiar nombres,
+apellidos y direcciones.
+
+LIMPIAR(texto) Elimina caracteres no imprimibles. Ejemplo: =LIMPIAR(A2)
+Uso: limpiar texto copiado de sistemas o documentos.
+
+MAYUSC(texto) Convierte el texto a mayúsculas. Ejemplo: =MAYUSC(A2) Uso:
+estandarizar códigos o identificadores.
+
+MINUSC(texto) Convierte el texto a minúsculas. Ejemplo: =MINUSC(A2) Uso:
+normalizar direcciones de correo.
+
+NOMPROPIO(texto) Pone en mayúscula la primera letra de cada palabra y el
+resto en minúscula. Ejemplo: =NOMPROPIO(ESPACIOS(A2)) Uso: normalizar
+nombres y localidades. Revisar excepciones como apellidos compuestos,
+siglas y nombres comerciales.
+
+SUSTITUIR(texto; texto_anterior; texto_nuevo) Reemplaza una cadena
+específica por otra. Ejemplo: =SUSTITUIR(A2;“-”;““) Uso: quitar guiones
+o cambiar separadores.
+
+REEMPLAZAR(texto; posición_inicial; núm_caracteres; texto_nuevo)
+Reemplaza caracteres según su posición. Ejemplo:
+=REEMPLAZAR(A2;1;2;“AR”) Uso: modificar segmentos fijos de códigos.
+
+HALLAR(texto_buscado; dentro_del_texto) Devuelve la posición de un texto
+dentro de otro; no distingue mayúsculas de minúsculas. Ejemplo:
+=HALLAR(“@”;A2) Uso: comprobar si aparece un carácter o separador.
+
+ENCONTRAR(texto_buscado; dentro_del_texto) Busca la posición de un texto
+y distingue mayúsculas de minúsculas. Ejemplo: =ENCONTRAR(“-”;A2) Uso:
+localizar separadores con distinción de mayúsculas.
+
+CONCAT(texto1; texto2; …) Une textos. Ejemplo: =CONCAT(A2;” “;B2) Uso:
+combinar nombre y apellido.
+
+UNIRCADENAS(delimitador; ignorar_vacías; texto1; …) Une textos usando un
+separador e ignorando opcionalmente celdas vacías. Ejemplo:
+=UNIRCADENAS(” “;VERDADERO;A2;B2;C2) Uso: construir nombres completos o
+direcciones.
+
+TEXTO(valor; formato) Convierte un número o fecha en texto con un
+formato específico. Ejemplo: =TEXTO(A2;“dd/mm/aaaa”) Uso: presentar
+fechas o códigos con formato. El resultado es texto, no una fecha
+numérica.
+
+TEXTOANTES(texto; delimitador) Devuelve el texto anterior a un
+delimitador (versiones compatibles). Ejemplo: =TEXTOANTES(A2;“@”) Uso:
+obtener la parte local de un correo.
+
+TEXTODESPUES(texto; delimitador) Devuelve el texto posterior a un
+delimitador (versiones compatibles). Ejemplo: =TEXTODESPUES(A2;“@”) Uso:
+extraer el dominio de un correo.
+
+============================================================ 4.
+FUNCIONES LÓGICAS Y DE CONTROL
+============================================================
+
+SI(prueba_lógica; valor_si_verdadero; valor_si_falso) Devuelve un
+resultado según se cumpla o no una condición. Ejemplo: =SI(A2=““;”FALTA
+DATO”;“OK”) Uso: identificar campos vacíos o clasificar registros.
+
+SI.CONJUNTO(prueba1; resultado1; prueba2; resultado2; …) Evalúa varias
+condiciones en orden (versiones compatibles). Uso: asignar categorías
+según distintos criterios.
+
+Y(condición1; condición2; …) Devuelve VERDADERO si todas las condiciones
+se cumplen. Ejemplo: =Y(A2<>““;B2<>”“) Uso: comprobar que varios campos
+estén completos.
+
+O(condición1; condición2; …) Devuelve VERDADERO si al menos una
+condición se cumple. Ejemplo: =O(A2=““;B2=”“) Uso: detectar si falta
+alguno de varios datos.
+
+NO(condición) Invierte VERDADERO/FALSO. Ejemplo: =NO(A2=““) Uso:
+invertir una condición lógica.
+
+SI.ERROR(valor; valor_si_error) Devuelve un resultado alternativo si la
+fórmula genera un error. Ejemplo:
+=SI.ERROR(BUSCARX(A2;TablaClientes[ID];TablaClientes[Email]);“NO
+ENCONTRADO”) Uso: presentar mensajes controlados. No debe utilizarse
+para ocultar errores sin investigarlos.
+
+ESBLANCO(valor) Comprueba si una celda está realmente vacía. Ejemplo:
+=ESBLANCO(A2) Uso: detectar campos faltantes.
+
+ESNUMERO(valor) Comprueba si el contenido es numérico. Ejemplo:
+=ESNUMERO(A2) Uso: validar números y valores que deberían ser numéricos.
+
+ESTEXTO(valor) Comprueba si el contenido es texto. Ejemplo: =ESTEXTO(A2)
+Uso: verificar tipos de datos.
+
+ESERROR(valor) Comprueba si una fórmula produce un error. Ejemplo:
+=ESERROR(A2) Uso: controles de calidad.
+
+============================================================ 5.
+FUNCIONES DE BÚSQUEDA Y REFERENCIA
+============================================================
+
+BUSCARX(valor_buscado; matriz_buscada; matriz_devuelta;
+[si_no_se_encuentra]) Busca un valor y devuelve el dato relacionado
+desde otro rango. Ejemplo: =BUSCARX(A2;Hoja2!A:A;Hoja2!D:D;“No
+encontrado”) Uso: completar o verificar información a partir de un
+identificador. Disponible en versiones modernas de Excel.
+
+BUSCARV(valor_buscado; matriz; indicador_columnas; [ordenado]) Busca en
+la primera columna de una matriz y devuelve un valor de otra columna a
+la derecha. Ejemplo: =BUSCARV(A2;Hoja2!A:D;4;FALSO) Uso: buscar datos en
+tablas antiguas o compatibles. FALSO exige coincidencia exacta;
+VERDADERO permite coincidencia aproximada y requiere datos ordenados.
+
+INDICE(matriz; núm_fila; [núm_columna]) Devuelve el valor ubicado en una
+posición de una matriz. Uso: recuperar un dato por posición.
+
+COINCIDIR(valor_buscado; matriz_buscada; tipo_de_coincidencia) Devuelve
+la posición de un valor dentro de un rango. Ejemplo:
+=COINCIDIR(A2;Hoja2!A:A;0) Uso: localizar la posición de un
+identificador. 0 solicita coincidencia exacta.
+
+INDICE + COINCIDIR Combinación flexible para buscar datos. Ejemplo:
+=INDICE(Hoja2!D:D;COINCIDIR(A2;Hoja2!A:A;0)) Uso: alternativa a BUSCARV
+cuando la columna de retorno está a la izquierda o se necesita
+flexibilidad.
+
+CONTAR.SI(rango; criterio) Cuenta celdas que cumplen una condición.
+Ejemplo: =CONTAR.SI(A:A;A2) Uso: detectar posibles duplicados. Si el
+resultado es mayor que 1, el valor aparece más de una vez.
+
+CONTAR.SI.CONJUNTO(rango_criterios1; criterio1; …) Cuenta registros que
+cumplen varios criterios. Ejemplo: =CONTAR.SI.CONJUNTO(A:A;A2;B:B;B2)
+Uso: detectar duplicados considerando más de un campo.
+
+FILTRAR(matriz; incluir; [si_vacío]) Devuelve filas que cumplen una
+condición (versiones compatibles). Ejemplo:
+=FILTRAR(A2:G301;G2:G301<>““) Uso: generar una vista de registros que
+cumplen criterios.
+
+ORDENAR(matriz; [índice_orden]; [orden]) Devuelve una matriz ordenada
+(versiones compatibles). Uso: crear listados ordenados sin alterar la
+fuente.
+
+UNICOS(matriz) Devuelve valores únicos (versiones compatibles). Uso:
+obtener listas sin repeticiones.
+
+============================================================ 6.
+FUNCIONES DE CONTEO Y RESUMEN
+============================================================
+
+SUMA(rango) Suma números. Ejemplo: =SUMA(C2:C100)
+
+PROMEDIO(rango) Calcula el promedio de valores numéricos. Ejemplo:
+=PROMEDIO(C2:C100)
+
+CONTAR(rango) Cuenta celdas que contienen números. Ejemplo:
+=CONTAR(C2:C100)
+
+CONTARA(rango) Cuenta celdas no vacías. Ejemplo: =CONTARA(A2:A301) Uso:
+contar registros con identificador.
+
+CONTAR.BLANCO(rango) Cuenta celdas vacías. Ejemplo:
+=CONTAR.BLANCO(D2:D301) Uso: medir datos faltantes.
+
+MAX(rango) Devuelve el valor máximo. MIN(rango) Devuelve el valor
+mínimo.
+
+SUMAR.SI(rango; criterio; [rango_suma]) Suma valores que cumplen un
+criterio. Uso: totalizar importes por categoría.
+
+SUMAR.SI.CONJUNTO(rango_suma; rango_criterios1; criterio1; …) Suma
+valores con varios criterios. Uso: resumir datos por categoría, fecha o
+estado.
+
+PROMEDIO.SI(rango; criterio; [rango_promedio]) Promedia valores que
+cumplen un criterio. Uso: obtener promedios por grupo.
+
+============================================================ 7.
+FUNCIONES DE FECHA Y HORA
+============================================================
+
+HOY() Devuelve la fecha actual y se actualiza al recalcular el libro.
+Uso: calcular antigüedad o controlar fechas.
+
+AHORA() Devuelve fecha y hora actuales; se actualiza al recalcular.
+
+FECHA(año; mes; día) Construye una fecha válida a partir de sus
+componentes. Ejemplo: =FECHA(2026;12;19)
+
+DIA(fecha) Extrae el día del mes.
+
+MES(fecha) Extrae el mes.
+
+AÑO(fecha) Extrae el año.
+
+DIASEM(fecha; [tipo]) Devuelve el número correspondiente al día de la
+semana.
+
+DIAS(fecha_final; fecha_inicial) Calcula la cantidad de días entre dos
+fechas.
+
+DIAS.LAB(fecha_inicial; fecha_final; [festivos]) Calcula días laborables
+excluyendo fines de semana y festivos indicados.
+
+FIN.MES(fecha_inicial; meses) Devuelve el último día del mes desplazado
+una cantidad de meses.
+
+FECHA.VALOR(texto_fecha) Convierte una fecha almacenada como texto en un
+valor de fecha, si el formato puede interpretarse según la configuración
+regional.
+
+Importante: una fecha puede verse como 19/12/2026 y estar almacenada
+como texto. Comprobar el tipo de dato antes de aplicar cálculos.
+
+============================================================ 8. COMANDOS
+Y HERRAMIENTAS DE LA CINTA DE OPCIONES
+============================================================
+
+ORDENAR: Pestaña Datos > Ordenar. Reorganiza registros por una o varias
+columnas. Expandir la selección para mantener juntas las filas.
+
+FILTRO: Pestaña Datos > Filtro. Agrega listas desplegables a los
+encabezados para mostrar registros según criterios.
+
+QUITAR DUPLICADOS: Pestaña Datos > Quitar duplicados. Elimina filas
+repetidas según las columnas seleccionadas. Trabajar sobre una copia y
+definir antes qué campos determinan que un registro es duplicado.
+
+TEXTO EN COLUMNAS: Pestaña Datos > Texto en columnas. Divide el
+contenido de una columna usando delimitadores (coma, espacio,
+tabulación, punto y coma) o posiciones fijas.
+
+RELLENO RÁPIDO: Pestaña Datos > Relleno rápido, o CTRL + E en versiones
+compatibles. Detecta patrones a partir de ejemplos y completa valores.
+Revisar siempre el resultado.
+
+VALIDACIÓN DE DATOS: Pestaña Datos > Validación de datos. Restringe lo
+que puede ingresarse en una celda: listas, números, fechas, longitudes o
+reglas personalizadas. Uso: crear listas desplegables y evitar entradas
+inválidas.
+
+FORMATO CONDICIONAL: Pestaña Inicio > Formato condicional. Resalta
+celdas según reglas. Uso: marcar duplicados, valores faltantes, fechas
+vencidas o datos fuera de rango.
+
+DAR FORMATO COMO TABLA: Pestaña Inicio > Dar formato como tabla, o
+CTRL + T. Convierte un rango en tabla con encabezados, filtros y
+expansión automática.
+
+BUSCAR Y REEMPLAZAR: CTRL + H. Busca un valor y lo reemplaza por otro.
+Revisar el alcance para evitar reemplazos no deseados.
+
+BUSCAR: CTRL + F. Localiza texto, números o valores dentro de una hoja o
+libro.
+
+PEGADO ESPECIAL: Inicio > Pegar > Pegado especial. Permite pegar
+valores, fórmulas, formatos o transponer filas y columnas. Pegar valores
+es útil para conservar resultados sin las fórmulas originales.
+
+ELIMINAR FILAS/COLUMNAS: Inicio > Eliminar. Elimina filas o columnas
+seleccionadas. No confundir con borrar el contenido de las celdas.
+
+BORRAR CONTENIDO: Inicio > Borrar > Borrar contenido. Elimina los
+valores o fórmulas sin necesariamente eliminar el formato de las celdas.
+
+INMOVILIZAR PANELES: Vista > Inmovilizar paneles. Mantiene visibles
+encabezados o columnas al desplazarse por una tabla extensa.
+
+QUITAR ESPACIOS / LIMPIAR: No son botones universales de limpieza. Se
+aplican mediante funciones ESPACIOS y LIMPIAR, Power Query o
+herramientas específicas.
+
+POWER QUERY: Datos > Obtener y transformar datos. Importa, combina,
+filtra, cambia tipos, divide columnas y transforma datos mediante pasos
+repetibles. Es especialmente útil cuando se reciben archivos similares
+periódicamente.
+
+============================================================ 9. TAREAS
+HABITUALES DE DATA ENTRY: EJEMPLOS
+============================================================
+
+A. NORMALIZAR NOMBRES Si el nombre original está en A2: =
+NOMPROPIO(ESPACIOS(LIMPIAR(A2))) Quita espacios sobrantes, caracteres no
+imprimibles y aplica formato de nombre propio. Revisar excepciones
+manualmente.
+
+B. NORMALIZAR CORREOS = MINUSC(ESPACIOS(LIMPIAR(A2))) Elimina espacios
+sobrantes y pasa el correo a minúsculas. Esto no garantiza que el correo
+exista ni que sea válido.
+
+C. DETECTAR POSIBLES DUPLICADOS POR EMAIL =CONTAR.SI($D2:D$301;D2) Un
+resultado mayor que 1 indica que el correo aparece más de una vez.
+Confirmar si realmente corresponde a la misma persona.
+
+D. MARCAR EMAILS SIN ARROBA =SI(ESNUMERO(HALLAR(“@”;D2));“REVISAR
+FORMATO”;“FALTA @”) Es un control básico, no una validación completa de
+correo.
+
+E. MARCAR CAMPOS VACÍOS =SI(A2=““;”FALTA DATO”;“OK”) Aplicar a cada
+columna relevante. Para comprobar celdas realmente vacías se puede usar
+ESBLANCO.
+
+F. COMBINAR NOMBRE Y APELLIDO =UNIRCADENAS(” “;VERDADERO;B2;C2) Une los
+campos sin agregar espacios innecesarios si uno está vacío.
+
+G. EXTRAER DOMINIO DE UN CORREO =TEXTODESPUES(D2;“@”) En versiones
+compatibles. Si no está disponible, puede utilizarse EXTRAE y HALLAR.
+
+H. CONTAR REGISTROS =CONTARA(A2:A301) Cuenta identificadores no vacíos.
+Ajustar el rango al tamaño real de la base.
+
+I. CONTAR REGISTROS SIN TELÉFONO =CONTAR.BLANCO(E2:E301) Cuenta celdas
+vacías de la columna de teléfono.
+
+J. BUSCAR UN CLIENTE POR ID
+=BUSCARX(A2;Clientes[Customer_ID];Clientes[Email];“No encontrado”) Busca
+el ID en la tabla Clientes y devuelve el correo asociado.
+
+============================================================ 10. ERRORES
+FRECUENTES DE EXCEL
+============================================================
+
+#N/A o #N/D: No se encontró el valor buscado. Revisar espacios, tipos de
+dato, coincidencia y existencia del identificador.
+
+#¡VALOR!: Uno o más argumentos tienen un tipo de dato incorrecto.
+
+#¡REF!: La fórmula contiene una referencia que dejó de ser válida, por
+ejemplo porque se eliminó una fila, columna o rango referenciado.
+
+#¿NOMBRE?: Excel no reconoce el nombre de una función, rango o texto de
+fórmula. Revisar idioma, escritura y comillas.
+
+#¡DIV/0!: Se intentó dividir por cero o por una celda vacía.
+
+#¡NUM!: Se produjo un problema con un valor numérico o con los
+argumentos de una función.
+
+####: La columna no tiene ancho suficiente para mostrar el contenido, o
+el formato no permite visualizarlo.
+
+NÚMEROS ALINEADOS A LA IZQUIERDA: Pueden estar almacenados como texto.
+Verificar antes de convertir, especialmente códigos postales, teléfonos
+e identificadores con ceros iniciales.
+
+FECHAS QUE NO SE ORDENAN CORRECTAMENTE: Posiblemente algunas fechas
+estén almacenadas como texto o mezclen formatos regionales.
+
+FÓRMULAS QUE NO CALCULAN: Comprobar que la celda no esté en formato
+Texto, que la fórmula comience con = y que el cálculo esté configurado
+en automático.
+
+============================================================ 11. CONTROL
+DE CALIDAD ANTES DE ENTREGAR
+============================================================
+
+[ ] El archivo original se conserva sin modificaciones. [ ] Los
+encabezados son claros y no están duplicados. [ ] Cada fila representa
+un único registro. [ ] No existen filas completamente vacías dentro de
+la tabla. [ ] Los identificadores son únicos cuando corresponde. [ ] Los
+duplicados fueron identificados y tratados según un criterio
+documentado. [ ] Los campos obligatorios fueron revisados. [ ] Los
+formatos de fecha son consistentes. [ ] Los correos fueron normalizados
+y los formatos sospechosos identificados. [ ] Los teléfonos conservan
+sus dígitos y códigos relevantes. [ ] Los números y fechas tienen el
+tipo de dato correcto. [ ] Las fórmulas fueron comprobadas. [ ] No
+quedan errores inesperados. [ ] Se revisó una muestra de registros
+manualmente. [ ] El archivo final tiene un nombre claro. [ ] Se
+documentaron las transformaciones realizadas.
+
+============================================================ 12. FLUJO
+DE TRABAJO PROFESIONAL
+============================================================
+
+1.  RECIBIR: Guardar el archivo original y confirmar el alcance del
+    trabajo.
+
+2.  INSPECCIONAR: Revisar hojas, encabezados, cantidad de registros,
+    tipos de datos y problemas visibles.
+
+3.  DEFINIR CRITERIOS: Acordar formatos, campos obligatorios, reglas de
+    duplicados y tratamiento de datos faltantes.
+
+4.  PROCESAR: Aplicar fórmulas, filtros, ordenar, validación,
+    herramientas de limpieza o Power Query según corresponda.
+
+5.  VERIFICAR: Comparar cantidad de registros antes y después, revisar
+    duplicados, vacíos, formatos y errores.
+
+6.  DOCUMENTAR: Registrar qué se modificó, qué se eliminó y qué quedó
+    pendiente de confirmación.
+
+7.  ENTREGAR: Guardar una copia final, clara y fácil de utilizar.
+    Incluir un breve informe de control de calidad cuando el alcance lo
+    requiera.
+
+RECOMENDACIÓN FINAL: En Data Entry, la velocidad no debe estar por
+encima de la precisión. Nunca eliminar registros dudosos sin un criterio
+acordado, nunca inventar datos faltantes y nunca sobrescribir la fuente
+original. Las fórmulas ayudan a detectar y transformar información, pero
+los resultados importantes deben verificarse antes de entregar el
+trabajo.
