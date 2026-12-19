@@ -1,4 +1,4 @@
-﻿# Proyecto-DataEntry
+﻿# Proyecto Data Entry
 
 Proyecto en Excel de ordenado y limpieza de datos de clientes.
 
