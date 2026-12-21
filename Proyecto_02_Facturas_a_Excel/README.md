@@ -4,6 +4,8 @@ Carga de 16 facturas de proveedores en PDF a una planilla de Excel, con control 
 
 > Todos los datos (empresas, CUIT, importes) son **ficticios**. El proyecto es una práctica para portfolio.
 
+![Del PDF a la planilla](04_documentation/Antes_y_Despues.png)
+
 ## El pedido
 
 Un cliente necesita pasar sus facturas de proveedores a Excel para que su contador cargue el IVA. Ver [PEDIDO_DEL_CLIENTE.md](PEDIDO_DEL_CLIENTE.md).
@@ -28,6 +30,7 @@ Un cliente necesita pasar sus facturas de proveedores a Excel para que su contad
 | `03_quality_control/Control_de_Calidad.md` | Controles aplicados y errores corregidos |
 | `04_documentation/Documentacion_Carga_Facturas.md` | Columnas, criterios y fórmulas |
 | `04_documentation/mensaje_entrega.md` | Mensaje de entrega al cliente |
+| `04_documentation/*.png` | Portada, antes y después y galería para el portfolio |
 
 ## Herramientas
 
