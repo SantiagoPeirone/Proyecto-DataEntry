@@ -1,26 +1,23 @@
-﻿# Proyecto Data Entry
+# Portfolio de Data Entry
 
-Portfolio de proyectos de data entry en Excel, con datos de práctica.
+Proyectos de carga, limpieza y control de datos en Excel. Todos usan datos de práctica.
 
-| Proyecto | Descripción |
+## Proyectos
+
+| # | Proyecto | Qué muestra |
+|---|---|---|
+| 01 | [Limpieza de datos de clientes](01-limpieza-datos-clientes/) | Normalización de 300 registros con fórmulas y columnas de control |
+| 02 | [Facturas PDF a Excel](02-facturas-pdf-a-excel/) | Carga de 16 facturas con detección de duplicados y resumen de totales |
+
+## Organización
+
+Cada proyecto tiene su propia carpeta y README:
+
+| Subcarpeta | Contenido |
 |---|---|
-| 01: Limpieza de datos de clientes | Normalización de 300 registros (carpetas de la raíz) |
-| [02: Facturas PDF a Excel](Proyecto_02_Facturas_a_Excel/README.md) | Carga de 16 facturas con control de duplicados y totales |
+| `01_raw_data/` | Datos originales, sin modificar |
+| `02_processed_data/` | Resultado final |
+| `03_quality_control/` | Controles de calidad, cuando el proyecto los incluye |
+| `04_documentation/` | Documentación e imágenes |
 
-## Proyecto 01: limpieza de datos de clientes
-
-### Estructura
-
-| Carpeta / archivo | Contenido |
-|---|---|
-| `01_raw_data/` | Datos originales sin modificar (`customers_raw.xlsx`) |
-| `02_processed_data/` | Datos limpios y ordenados (`customers_clean.xlsx`) |
-| `03_quality_control/` | Controles de calidad de los datos (pendiente) |
-| `04_documentation/` | Documentación de la limpieza y material de portfolio |
-| `Guia_Excel_Data_Entry_Comandos_y_Funciones.txt` | Guía de referencia de funciones, comandos y atajos de Excel para data entry |
-
-### Flujo de trabajo
-
-1. Partir de los datos originales en `01_raw_data/`, sin editarlos.
-2. Limpiar, ordenar y estandarizar los datos, guardando el resultado en `02_processed_data/`.
-3. Verificar la calidad del resultado y documentar los criterios aplicados.
+En [`recursos/`](recursos/) hay una guía de funciones y atajos de Excel.

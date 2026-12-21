@@ -94,4 +94,3 @@ Pendientes y decisiones abiertas:
 3. **Capitalización.** Los nombres y ciudades quedan en minúsculas. Si se quieren con inicial mayúscula, se puede usar `PROPER` (en español, `NOMPROPIO`).
 4. **Formato de fecha.** Las fechas son valores reales, pero el formato de celda es `mm-dd-yy`. Conviene cambiarlo a `dd/mm/aaaa` para no confundir el día con el mes.
 5. **Teléfonos (resuelto).** Todos se muestran con un único formato, `+54 9 AA NNNN-NNNN`, tanto los que venían con prefijo como los de 10 dígitos. Se asume que los números de 10 dígitos son móviles de Argentina; si alguno es fijo, el `9` no corresponde.
-6. **Carpeta `03_quality_control`.** Todavía está vacía. Los controles de esta documentación podrían pasar ahí como hoja de verificación.
