@@ -1,16 +1,12 @@
 # Proyecto 02: Facturas PDF a Excel
 
-Carga de 16 facturas de proveedores en PDF a una planilla de Excel, con control de duplicados y resumen de totales e IVA.
+Carga de 16 facturas de proveedores en PDF a Excel, con control de duplicados y resumen de IVA.
 
-> Todos los datos (empresas, CUIT, importes) son **ficticios**. El proyecto es una práctica para portfolio.
+> Datos de práctica, ficticios.
 
-![Del PDF a la planilla](04_documentation/Antes_y_Despues.png)
+![Proyecto 02: Facturas PDF a Excel](portfolio/antes_y_despues.png)
 
-## El pedido
-
-Un cliente necesita pasar sus facturas de proveedores a Excel para que su contador cargue el IVA. Ver [PEDIDO_DEL_CLIENTE.md](PEDIDO_DEL_CLIENTE.md).
-
-## El resultado
+## Resultado
 
 | Concepto | Valor |
 |---|---|
@@ -21,17 +17,13 @@ Un cliente necesita pasar sus facturas de proveedores a Excel para que su contad
 | IVA | $ 834.070,65 |
 | **Total facturado** | **$ 6.240.135,65** |
 
-## Estructura
+## Archivos
 
-| Carpeta / archivo | Contenido |
-|---|---|
-| `01_raw_data/facturas_pdf/` | Facturas originales, sin modificar (3 diseños distintos) |
-| `02_processed_data/facturas_transcritas.xlsx` | Planilla final: hoja de facturas y hoja `Resumen` |
-| `03_quality_control/Control_de_Calidad.md` | Controles aplicados y errores corregidos |
-| `04_documentation/Documentacion_Carga_Facturas.md` | Columnas, criterios y fórmulas |
-| `04_documentation/mensaje_entrega.md` | Mensaje de entrega al cliente |
-| `04_documentation/*.png` | Portada, antes y después y galería para el portfolio |
+- [Pedido del cliente](PEDIDO_DEL_CLIENTE.md)
+- [Facturas originales](01_raw_data/facturas_pdf/)
+- [Planilla final](02_processed_data/facturas_transcritas.xlsx)
+- [Control de calidad](03_quality_control/Control_de_Calidad.md)
+- [Documentación](04_documentation/Documentacion_Carga_Facturas.md)
+- [Mensaje de entrega](04_documentation/mensaje_entrega.md)
 
-## Herramientas
-
-Excel: tabla con formato, fórmulas (`SI`, `CONTAR.SI`, `SUMAR.SI.CONJUNTO`, `CONTARA`) y formato condicional.
+**[Ver el portfolio en PDF](portfolio/portfolio.pdf)**

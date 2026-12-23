@@ -1,24 +1,19 @@
 # Portfolio de Data Entry
 
-Proyectos de carga, limpieza y control de datos en Excel. Todos usan datos de práctica.
+Carga, limpieza y control de datos en Excel. Todos los proyectos usan datos de práctica.
 
-## Proyectos
+| [![Proyecto 01](01-limpieza-datos-clientes/portfolio/portada.png)](01-limpieza-datos-clientes/) | [![Proyecto 02](02-facturas-pdf-a-excel/portfolio/portada.png)](02-facturas-pdf-a-excel/) | [![Proyecto 03](03-catalogo-ecommerce/portfolio/portada.png)](03-catalogo-ecommerce/) |
+|:---:|:---:|:---:|
+| **[Limpieza de datos](01-limpieza-datos-clientes/)**<br>300 registros normalizados | **[Facturas PDF a Excel](02-facturas-pdf-a-excel/)**<br>16 facturas y 1 duplicado detectado | **[Catálogo e-commerce](03-catalogo-ecommerce/)**<br>3 listas unificadas en 100 productos |
 
-| # | Proyecto | Qué muestra |
-|---|---|---|
-| 01 | [Limpieza de datos de clientes](01-limpieza-datos-clientes/) | Normalización de 300 registros con fórmulas y columnas de control |
-| 02 | [Facturas PDF a Excel](02-facturas-pdf-a-excel/) | Carga de 16 facturas con detección de duplicados y resumen de totales |
-| 03 | [Catálogo para tienda online](03-catalogo-ecommerce/) | Unificación de 3 listas de proveedores en 100 productos, con precios y CSV |
+## Cómo está organizado
 
-## Organización
-
-Cada proyecto tiene su propia carpeta y README:
-
-| Subcarpeta | Contenido |
+| Carpeta | Contenido |
 |---|---|
 | `01_raw_data/` | Datos originales, sin modificar |
 | `02_processed_data/` | Resultado final |
 | `03_quality_control/` | Controles de calidad, cuando el proyecto los incluye |
-| `04_documentation/` | Documentación e imágenes |
+| `04_documentation/` | Cómo se hizo |
+| `portfolio/` | Portada, imágenes y PDF |
 
 En [`recursos/`](recursos/) hay una guía de funciones y atajos de Excel.
