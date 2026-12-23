@@ -1,0 +1,101 @@
+﻿SKU;Nombre;Categoria;Precio;Stock;Descripción
+COM-001;Auriculares bluetooth;Computación;43900;49;Auriculares bluetooth. Categoría: Computación.
+COM-002;Auriculares con micrófono;Computación;68600;57;Auriculares con micrófono. Categoría: Computación.
+COM-003;Auriculares gamer;Computación;16900;2;Auriculares gamer. Categoría: Computación.
+COM-004;Auriculares in-ear;Computación;61700;57;Auriculares in-ear. Categoría: Computación.
+COM-005;Auriculares para oficina;Computación;40300;81;Auriculares para oficina. Categoría: Computación.
+COM-006;Cable de red 3 m;Computación;32400;2;Cable de red 3 m. Categoría: Computación.
+COM-007;Cable HDMI 2 m;Computación;69600;1;Cable HDMI 2 m. Categoría: Computación.
+COM-008;Cable HDMI 5 m;Computación;50500;26;Cable HDMI 5 m. Categoría: Computación.
+COM-009;Cable USB-C 1 m;Computación;65900;52;Cable USB-C 1 m. Categoría: Computación.
+COM-010;Cable VGA 1,5 m;Computación;77200;42;Cable VGA 1,5 m. Categoría: Computación.
+COM-011;Mouse bluetooth;Computación;14200;26;Mouse bluetooth. Categoría: Computación.
+COM-012;Mouse gamer;Computación;7500;2;Mouse gamer. Categoría: Computación.
+COM-013;Mouse inalámbrico;Computación;27200;4;Mouse inalámbrico. Categoría: Computación.
+COM-014;Mouse USB óptico;Computación;68000;46;Mouse USB óptico. Categoría: Computación.
+COM-015;Mouse vertical;Computación;78500;8;Mouse vertical. Categoría: Computación.
+COM-016;Pendrive 128 GB;Computación;6100;5;Pendrive 128 GB. Categoría: Computación.
+COM-017;Pendrive 16 GB;Computación;37700;39;Pendrive 16 GB. Categoría: Computación.
+COM-018;Pendrive 256 GB;Computación;17200;4;Pendrive 256 GB. Categoría: Computación.
+COM-019;Pendrive 32 GB;Computación;45900;80;Pendrive 32 GB. Categoría: Computación.
+COM-020;Pendrive 64 GB;Computación;74500;14;Pendrive 64 GB. Categoría: Computación.
+COM-021;Teclado bluetooth;Computación;9600;55;Teclado bluetooth. Categoría: Computación.
+COM-022;Teclado inalámbrico;Computación;10400;57;Teclado inalámbrico. Categoría: Computación.
+COM-023;Teclado mecánico;Computación;31700;59;Teclado mecánico. Categoría: Computación.
+COM-024;Teclado numérico;Computación;38900;40;Teclado numérico. Categoría: Computación.
+COM-025;Teclado USB;Computación;13200;50;Teclado USB. Categoría: Computación.
+FER-001;Cinta aisladora;Ferretería;11500;70;Cinta aisladora. Categoría: Ferretería.
+FER-002;Cinta de embalar;Ferretería;10500;31;Cinta de embalar. Categoría: Ferretería.
+FER-003;Cinta de papel;Ferretería;2600;5;Cinta de papel. Categoría: Ferretería.
+FER-004;Cinta métrica 3 m;Ferretería;20100;53;Cinta métrica 3 m. Categoría: Ferretería.
+FER-005;Cinta métrica 5 m;Ferretería;9300;50;Cinta métrica 5 m. Categoría: Ferretería.
+FER-006;Destornillador Phillips chico;Ferretería;26400;39;Destornillador Phillips chico. Categoría: Ferretería.
+FER-007;Destornillador Phillips grande;Ferretería;2900;26;Destornillador Phillips grande. Categoría: Ferretería.
+FER-008;Destornillador plano chico;Ferretería;8200;17;Destornillador plano chico. Categoría: Ferretería.
+FER-009;Destornillador plano grande;Ferretería;24800;40;Destornillador plano grande. Categoría: Ferretería.
+FER-010;Destornillador set x6;Ferretería;32200;56;Destornillador set x6. Categoría: Ferretería.
+FER-011;Llave Allen set x9;Ferretería;15900;16;Llave Allen set x9. Categoría: Ferretería.
+FER-012;"Llave de caño 12""";Ferretería;11500;47;"Llave de caño 12"". Categoría: Ferretería."
+FER-013;"Llave francesa 10""";Ferretería;34600;46;"Llave francesa 10"". Categoría: Ferretería."
+FER-014;"Llave francesa 8""";Ferretería;15700;33;"Llave francesa 8"". Categoría: Ferretería."
+FER-015;Llave inglesa;Ferretería;39600;12;Llave inglesa. Categoría: Ferretería.
+FER-016;Martillo bolita;Ferretería;36300;33;Martillo bolita. Categoría: Ferretería.
+FER-017;Martillo carpintero;Ferretería;6200;69;Martillo carpintero. Categoría: Ferretería.
+FER-018;Martillo de goma;Ferretería;37900;31;Martillo de goma. Categoría: Ferretería.
+FER-019;Martillo maza 1 kg;Ferretería;14700;13;Martillo maza 1 kg. Categoría: Ferretería.
+FER-020;Martillo mini;Ferretería;43300;40;Martillo mini. Categoría: Ferretería.
+FER-021;Tornillos autoperforante x50;Ferretería;31100;55;Tornillos autoperforante x50. Categoría: Ferretería.
+FER-022;Tornillos chapa 8x1/2 x100;Ferretería;10700;115;Tornillos chapa 8x1/2 x100. Categoría: Ferretería.
+FER-023;Tornillos con tarugo 8 mm x20;Ferretería;33000;31;Tornillos con tarugo 8 mm x20. Categoría: Ferretería.
+FER-024;Tornillos madera 3x20 x100;Ferretería;32900;48;Tornillos madera 3x20 x100. Categoría: Ferretería.
+FER-025;Tornillos madera 4x40 x100;Ferretería;29800;83;Tornillos madera 4x40 x100. Categoría: Ferretería.
+LIB-001;Carpeta A4 lomo ancho;Librería;12400;39;Carpeta A4 lomo ancho. Categoría: Librería.
+LIB-002;Carpeta A4 lomo angosto;Librería;9400;59;Carpeta A4 lomo angosto. Categoría: Librería.
+LIB-003;Carpeta con ganchos;Librería;5100;43;Carpeta con ganchos. Categoría: Librería.
+LIB-004;Carpeta escolar N°3;Librería;14200;31;Carpeta escolar N°3. Categoría: Librería.
+LIB-005;Carpeta oficio lomo ancho;Librería;6100;10;Carpeta oficio lomo ancho. Categoría: Librería.
+LIB-006;Cuaderno tapa dura azul;Librería;14700;24;Cuaderno tapa dura azul. Categoría: Librería.
+LIB-007;Cuaderno tapa dura negro;Librería;12800;29;Cuaderno tapa dura negro. Categoría: Librería.
+LIB-008;Cuaderno tapa dura rayado;Librería;12400;38;Cuaderno tapa dura rayado. Categoría: Librería.
+LIB-009;Cuaderno tapa dura rojo;Librería;12400;38;Cuaderno tapa dura rojo. Categoría: Librería.
+LIB-010;Cuaderno tapa dura verde;Librería;19200;53;Cuaderno tapa dura verde. Categoría: Librería.
+LIB-011;Lapicera azul;Librería;13600;20;Lapicera azul. Categoría: Librería.
+LIB-012;Lapicera negra;Librería;15200;28;Lapicera negra. Categoría: Librería.
+LIB-013;Lapicera roja;Librería;7100;0;Lapicera roja. Categoría: Librería.
+LIB-014;Lapicera verde;Librería;6500;68;Lapicera verde. Categoría: Librería.
+LIB-015;Lapicera violeta;Librería;13700;27;Lapicera violeta. Categoría: Librería.
+LIB-016;Marcador para pizarra azul;Librería;3600;73;Marcador para pizarra azul. Categoría: Librería.
+LIB-017;Marcador para pizarra negro;Librería;15400;20;Marcador para pizarra negro. Categoría: Librería.
+LIB-018;Marcador permanente negro;Librería;17400;24;Marcador permanente negro. Categoría: Librería.
+LIB-019;Marcador permanente rojo;Librería;16200;59;Marcador permanente rojo. Categoría: Librería.
+LIB-020;Marcador resaltador amarillo;Librería;11300;74;Marcador resaltador amarillo. Categoría: Librería.
+LIB-021;Resma papel A3 80 g;Librería;5200;57;Resma papel A3 80 g. Categoría: Librería.
+LIB-022;Resma papel A4 70 g;Librería;12900;7;Resma papel A4 70 g. Categoría: Librería.
+LIB-023;Resma papel A4 80 g;Librería;16100;12;Resma papel A4 80 g. Categoría: Librería.
+LIB-024;Resma papel oficio 70 g;Librería;15800;45;Resma papel oficio 70 g. Categoría: Librería.
+LIB-025;Resma papel oficio 80 g;Librería;7000;59;Resma papel oficio 80 g. Categoría: Librería.
+LIM-001;Bolsas de residuo 45x60 cm;Limpieza;9400;24;Bolsas de residuo 45x60 cm. Categoría: Limpieza.
+LIM-002;Bolsas de residuo 60x90 cm;Limpieza;3300;7;Bolsas de residuo 60x90 cm. Categoría: Limpieza.
+LIM-003;Bolsas de residuo 80x110 cm;Limpieza;19400;24;Bolsas de residuo 80x110 cm. Categoría: Limpieza.
+LIM-004;Bolsas de residuo 90x120 cm;Limpieza;15800;0;Bolsas de residuo 90x120 cm. Categoría: Limpieza.
+LIM-005;Bolsas de residuo con manija;Limpieza;16600;44;Bolsas de residuo con manija. Categoría: Limpieza.
+LIM-006;Desinfectante cítrico 900 ml;Limpieza;9000;16;Desinfectante cítrico 900 ml. Categoría: Limpieza.
+LIM-007;Desinfectante en aerosol;Limpieza;14300;54;Desinfectante en aerosol. Categoría: Limpieza.
+LIM-008;Desinfectante lavanda 5 L;Limpieza;11700;53;Desinfectante lavanda 5 L. Categoría: Limpieza.
+LIM-009;Desinfectante lavanda 900 ml;Limpieza;17400;31;Desinfectante lavanda 900 ml. Categoría: Limpieza.
+LIM-010;Desinfectante pino 900 ml;Limpieza;4200;4;Desinfectante pino 900 ml. Categoría: Limpieza.
+LIM-011;Detergente 1,5 L;Limpieza;21000;35;Detergente 1,5 L. Categoría: Limpieza.
+LIM-012;Detergente 10 L;Limpieza;2300;29;Detergente 10 L. Categoría: Limpieza.
+LIM-013;Detergente 5 L;Limpieza;12400;30;Detergente 5 L. Categoría: Limpieza.
+LIM-014;Detergente 500 ml;Limpieza;13500;28;Detergente 500 ml. Categoría: Limpieza.
+LIM-015;Detergente 750 ml;Limpieza;10200;5;Detergente 750 ml. Categoría: Limpieza.
+LIM-016;Guantes descartables x100;Limpieza;9600;37;Guantes descartables x100. Categoría: Limpieza.
+LIM-017;Guantes talle L;Limpieza;2000;14;Guantes talle L. Categoría: Limpieza.
+LIM-018;Guantes talle M;Limpieza;3900;43;Guantes talle M. Categoría: Limpieza.
+LIM-019;Guantes talle S;Limpieza;15900;95;Guantes talle S. Categoría: Limpieza.
+LIM-020;Guantes talle XL;Limpieza;1400;5;Guantes talle XL. Categoría: Limpieza.
+LIM-021;Lavandina 1 L;Limpieza;4000;21;Lavandina 1 L. Categoría: Limpieza.
+LIM-022;Lavandina 2 L;Limpieza;5500;33;Lavandina 2 L. Categoría: Limpieza.
+LIM-023;Lavandina 4 L;Limpieza;16800;4;Lavandina 4 L. Categoría: Limpieza.
+LIM-024;Lavandina 5 L;Limpieza;5500;28;Lavandina 5 L. Categoría: Limpieza.
+LIM-025;Lavandina en gel 750 ml;Limpieza;12500;34;Lavandina en gel 750 ml. Categoría: Limpieza.

@@ -8,6 +8,7 @@ Proyectos de carga, limpieza y control de datos en Excel. Todos usan datos de pr
 |---|---|---|
 | 01 | [Limpieza de datos de clientes](01-limpieza-datos-clientes/) | Normalización de 300 registros con fórmulas y columnas de control |
 | 02 | [Facturas PDF a Excel](02-facturas-pdf-a-excel/) | Carga de 16 facturas con detección de duplicados y resumen de totales |
+| 03 | [Catálogo para tienda online](03-catalogo-ecommerce/) | Unificación de 3 listas de proveedores en 100 productos, con precios y CSV |
 
 ## Organización
 
