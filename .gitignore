@@ -3,3 +3,7 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
+
+# Proyecto 04: datos de negocios reales, no publicar
+04-busqueda-contactos/01_raw_data/
+04-busqueda-contactos/02_processed_data/
